@@ -2,7 +2,7 @@
 
 Some scattered early thoughts on what significant changes might be coming in diesel 4.
 
-* Python 3 only
+* Python 3 (only?)
 * Remove dead code
 * Extension system for code that wants to introspect diesel
 * Reduce external dependencies
