@@ -4,7 +4,7 @@ Some scattered early thoughts on what significant changes might be coming in die
 
 * Python 3 (only?)
 * Remove dead code
-* Extension system for code that wants to introspect diesel
+* [Extension system](https://github.com/dieseldev/diesel/wiki/diesel-4---Extensions) for code that wants to introspect diesel
 * Reduce external dependencies
 * [Refactor transports (TCP, UDP, ZeroMQ, Nitro)](https://github.com/dieseldev/diesel/wiki/diesel-4---Transport-Refactor)
 * ???
