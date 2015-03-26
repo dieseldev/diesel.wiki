@@ -2,9 +2,8 @@
 
 Some scattered early thoughts on what significant changes might be coming in diesel 4.
 
-* Python 3 (only?)
+* Python 3 support
 * Remove dead code
 * [Extension system](https://github.com/dieseldev/diesel/wiki/diesel-4---Extensions) for code that wants to introspect diesel
-* Reduce external dependencies
 * [Refactor transports (TCP, UDP, ZeroMQ, Nitro)](https://github.com/dieseldev/diesel/wiki/diesel-4---Transport-Refactor)
 * ???
